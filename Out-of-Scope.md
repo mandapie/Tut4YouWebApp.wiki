@@ -9,5 +9,5 @@ The session timer has been changed since our original proposal. Before, both the
 It was initially stated that payments would be made before the tutoring session had started. Doing this would allow tutors to be protected from students not paying for a tutoring session. However, this has since been changed to making payments after the tutoring session. This is because a session may not run as long it was planned for or it may go over if the student requires more help.
 ## Scheduling
 We previously had mentioned that a Google Calendar API would be implemented into Tut4You. This API was initially going to be used as the schedule for a tutor, but we have removed that feature and have instead implemented an availability schedule where tutors will add their availability from Monday through Sunday.
-## Availabilites
+## Availability
 In our original proposal, we had discussed a feature to turn off notifications, but have decided to remove that feature as a tutor’s availability will be used instead. Now, tutors will only receive notifications if they are available and ‘do not disturb’ mode is off. 
