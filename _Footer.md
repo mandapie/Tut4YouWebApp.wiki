@@ -1,0 +1,1 @@
+This is a CSULB CECS 493 Senior Project (c) 2017-2018
