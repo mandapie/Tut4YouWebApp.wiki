@@ -6,20 +6,17 @@ Tutors are the second type of user and have access to all student features as we
 To register as a tutor there are some extra requirements that are not needed when registering as a student. The first extra requirement is adding an hourly rate to let tutors choose how much the tutor will be paid. Tutors will be required to submit an unofficial transcript for the course they are trying to teach in order to ensure the quality of their tutoring. In the case that a tutor receives multiple poor ratings, their transcript will be reviewed by a moderator before further action is taken (See Banned/Suspended User). Tutors will also need to submit a default zip code location which is a location of where most likely the tutor will be located at, as well as a max radius that the tutor is willing to tutor. The tutor will be able to update their default zip code on their profile page.
 ### Zip Code:
 When logging in, a window will appear asking if the tutor is at the set default zip code location. If the tutor is not at the default zip code location, the tutor will be asked to update to a current zip code location. This will allow students to find the most updated location of the tutors when making a request.
-
 ### Availability:
 For tutors to be found when students make requests, they first need to add their availability. Tutors can set up their availability for the week (which will consist of a Monday through Sunday with a start and end time for each day). The availability will be set for every week. There is also a “Do Not Disturb” toggle switch that a tutor can turn on or turn off. When this “Do Not Disturb” toggle button is on, tutors will not receive requests from students until they turn it back off. Along with this, tutors may continuously update their availability as they need. Tutors will be able to set their travel radius so that when students send a request they will only receive a notification if they are within that set distance from the student.
-
 ### Adding Courses:
 Similar with adding a availability, tutors will need to add the courses they can tutor in before they are requested by students. Tutors will be able to add their courses by first selecting a subject (Math, English, Biology, etc.) and then the corresponding courses (Calculus 1, Composition 1, General Biology 1) under that subject. If the course that a tutor is trying to add is not there, an option to manually add the course will be available. 
 When adding courses, tutors should add courses where they received a “B” grade or higher. In order to verify this, we will require tutors to submit an unofficial transcript when a tutor registers for Tut4You on the registration page. 
-While tutors should really only add courses they have taken in the past, an exception to this would be if a tutor has taken a higher level course and they feel they can tutor the course below proficiently as well. In this case, the tutor can add the lower level course to their profile. However, if the tutor’s overall rating is a  2.0, then disciplinary action may take place(See Banned/Suspended User). 
-
+While tutors should really only add courses they have taken in the past, an exception to this would be if a tutor has taken a higher level course and they feel they can tutor the course below proficiently as well. In this case, the tutor can add the lower level course to their profile. However, if the tutor’s overall rating is a  2.0, then disciplinary action may take place(See Banned/Suspended User).
 ## C. Moderators
 Our third type of user is the moderator. Although we place trust in the tutors that they will tutor students in a proper manner, things might not always go smoothly. We have decided to place a system for moderators to review tutors if they have been receiving poor ratings. A moderator’s main task is to ban or suspend users who they feel are using the web application improperly (See Banned/Suspended User). 
 Unlike other users, features unique to moderators are:
-Ability to chat with both students and tutors in order to resolve any potential problems. 
-Ability to view tutors’ transcripts.
-Ability to view resume of applicants.
-Ability to either ban (permanent) or suspend users.
+- Ability to chat with both students and tutors in order to resolve any potential problems. 
+- Ability to view tutors’ transcripts.
+- Ability to view resume of applicants.
+- Ability to either ban (permanent) or suspend users.
 To become a moderator, a user may apply. To apply, a user must be logged in and navigate to the profile page where there will be an option to apply as a moderator. There the user will describe why they would like to become a moderator as well as upload a resume. The users that are already moderators will review the applications and be able to accept or decline the applicants.
