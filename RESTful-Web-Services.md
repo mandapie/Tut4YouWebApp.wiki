@@ -1,2 +1,15 @@
 ## Zipcodes API
 ## PayPal API
+
+
+**https://developer.paypal.com/docs/classic/products/adaptive-payments/**
+
+**Introduction:**
+One of the APIs was the PayPal API, specifically their Adaptive Payments API. Their Adaptive Payments API was the best solution to fit within our modeling scheme. The API can be used in many different ways, from paying one business to paying multiple businesses and splitting the payment based on a percentage. For our particular solution, Adaptive Payments API allowed us to set up a transaction for a student to pay a tutor for their service.
+
+In order to reach this step, a student would request a tutor. Once a tutor has accepted their request, the two individuals would have a tutoring session. Once the tutoring session is over, the student can login to their account and pay the tutor for their service. When a student clicks “Pay Now”, it will generate a ‘paykey’ which is used to generate a transaction and be used to navigate to PayPal. The cost of the session will vary based on the tutor’s hourly rate and the length of the tutoring session. Once the tutoring session is paid for, the payment is stored in the database and a student and tutor can view the payment in their “My Payments” tab. Because the Adaptive Payments API is being used in a development/sandbox environment, there are no fees involved with the transactions.
+
+The Adaptive Payments API is being used every instance a students pay a tutor. It generates a ‘paykey’ (value that is used to identify a payment) in order to redirect the user to PayPal’s website to fulfill the transaction. It also calls the API to grab the payment details (PaymentDetails is an API reference of Adaptive Payments).
+
+**Summary of PayPal Terms:** In order to be a developer that uses PayPal’s sandbox environment, the developer must agree and follow the terms of service. Because our development team worked in the sandbox environment only, the terms of service for the team to abide by was much shorter. Since the team member, Syed, had worked on the PayPal API, he had to have a PayPal account in good standing, which is one of the major requirements. The security of the web application was important, so PayPal had the requirements which that the team could not “sell, transfer, sublicense, or disclose your App ID, API Credentials or other PayPal Account credentials to any third party” (PayPal Terms of Service). None of the data that was used in testing could be real. All data was non-live, anonymous data. In addition, no malicious bots or spiders could be used in conjunction with PayPal’s sandbox environment. Furthermore, there has been a User Agreement that users will read before registering with the web application. If the user agrees, this will ensure that the web application is allowed to make an API call or store PayPal user information with the consent of the user. In regards to the transaction between a student and tutor, the amount sent/received must “flow directly from the Buyer's PayPal Account to the Seller's PayPal Account” (PayPal Terms of Service). These were the major requirements necessary to follow in the sandbox environment of PayPal.
+****
