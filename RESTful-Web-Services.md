@@ -5,15 +5,15 @@
 **Introduction:**
 A RESTful API implemented was a zip code api provided by www.zip-codes.com. The site features a handful of useful zip code API's to be used, but the API that our team specifically used was the "ZIP Code Radius Finder" which retrieves zip codes based on a zip code and radius input. For our needs, the API was used when requesting for tutors, allowing the student to enter a zip code and radius as part of the request process when requesting for a tutor. 
 
-When using this zip code api, we stored the zip code and radius input, as well as all the zip codes within the radius of that input. Doing so would allow for less API calls if a user was using an zip code and radius input when making a request.
+When using this zip code api, we stored the zip code and radius input in our database, as well as all the zip codes within the radius of that input. Doing so would allow for less API calls if a user was using a zip code and radius input that was already previously made by another user.
 
 **Datasheer, LLC ZIP Code API Terms of Service Agreement**
 limitations on use related to the Datasheer API:
--Caching Data. No Data is permitted to be cached.
--Secure Storage Measures. All Data should be stored and served using strong encryption.
--Delete at User Request. You must delete all Data you have collected from a Datasheer user upon request by that user, and when the Datasheer user de-authorizes your Application or closes his or her account with you. Similarly, when a team stops using your Application, you should delete all Data obtained from that team. The restrictions of this Section do not apply to Data that Datasheer users also provide directly to you and that is separately entered or uploaded to you by the user of your Application.
--Deletion at Termination. If we terminate your use of the Datasheer API for any reason, then you must permanently delete all Data and any other information that you stored pursuant to your use of the Datasheer API, except when doing so would cause you to violate any law or obligation imposed by a governmental authority. This provision does not require a Datasheer user to delete Data stored in Datasheer if the Datasheer user is prohibited from accessing the Datasheer API.
--No Other Storing. You may not copy or store any Data or capture or store any information expressed by the Data (such as hashed or transferred data), except to the extent permitted by this API TOS.
+* Caching Data. No Data is permitted to be cached.
+* Secure Storage Measures. All Data should be stored and served using strong encryption.
+* Delete at User Request. You must delete all Data you have collected from a Datasheer user upon request by that user, and when the Datasheer user de-authorizes your Application or closes his or her account with you. Similarly, when a team stops using your Application, you should delete all Data obtained from that team. The restrictions of this Section do not apply to Data that Datasheer users also provide directly to you and that is separately entered or uploaded to you by the user of your Application.
+* Deletion at Termination. If we terminate your use of the Datasheer API for any reason, then you must permanently delete all Data and any other information that you stored pursuant to your use of the Datasheer API, except when doing so would cause you to violate any law or obligation imposed by a governmental authority. This provision does not require a Datasheer user to delete Data stored in Datasheer if the Datasheer user is prohibited from accessing the Datasheer API.
+* No Other Storing. You may not copy or store any Data or capture or store any information expressed by the Data (such as hashed or transferred data), except to the extent permitted by this API TOS.
 
 ## PayPal API
 
