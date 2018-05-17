@@ -35,3 +35,4 @@
 - <a href="../wiki/Tut4You-API">Tut4You API</a>
 - <a href="../wiki/UML-Model">UML Model</a>
 - <a href="../wiki/RESTful-Web-Services">RESTful Web Services</a>
+- <a href="../wiki/Other-API-Services">Other API Services</a>
