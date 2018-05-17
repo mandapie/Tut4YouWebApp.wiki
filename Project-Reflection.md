@@ -11,7 +11,7 @@
 ### Git System
 We struggled with git merges up until the end because the majority of our group was not familiar with it. If we had to do something differently it would be to merge more often and earlier so we do not run into as many merge conflicts before each release.
 ### Teamwork/Communication
-Teamwork and communication was very lacking in our group in the beginning and did not improve until the latter stages of this project. We did not realize how important communication was, but realized its importance as time progressed.
+Teamwork and communication was very lacking in our group in the beginning and did not improve until the latter stages of this project. We did not realize how important communication was, but realized its importance as time progressed. Communication towards the end of the course improved and because of this problems were resolved quicker.
 ### Preparedness From Previous Classes
 One area where we consistently struggled as a group was in creating a UML for our project. Since none of us were adept at creating UML diagrams it took a lot of trial and error just to understand the mistakes we were making.
 ### Scrum Agile Framework
