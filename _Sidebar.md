@@ -31,7 +31,7 @@
   - <a href="../wiki/Out-of-Scope#availability">Availability</a>
 - <a href="../wiki/Product-Backlog">Product Backlog</a>
 - <a href="../wiki/Project-Reflection">Project Reflection</a>
-- <a href="../wiki/About-the-Developers">About The Developers</a>
+- <a href="../wiki/About-Development">About The Developers</a>
 - <a href="../wiki/Tut4You-API">Tut4You API</a>
 - <a href="../wiki/UML-Model">UML Model</a>
 - <a href="../wiki/RESTful-Web-Services">RESTful Web Services</a>
