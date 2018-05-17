@@ -7,6 +7,8 @@
 
 -Students being able to respond back to tutor's responses on the forum was not able to be implemented. The relationship between Question and Response only allowed for there to be multiple responses to one question not many questions to many responses.
 
+-While students can view questions and ask new question on the forum, they cannot search for questions.
+
 ## Team Experiences
 ### Git System
 We struggled with git merges up until the end because the majority of our group was not familiar with it. If we had to do something differently it would be to merge more often and earlier so we do not run into as many merge conflicts before each release.
