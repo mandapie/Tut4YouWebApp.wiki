@@ -11,7 +11,7 @@ _**Get Started**_
 You do not need any special accounts. You can just the API endpoints to access the Tutors4You API.
 API Endpoints
 
-All API resources are accessed from the https://18.221.187.5:8080/Tut4YouWebApp endpoint.
+All API resources are accessed from the https://18.221.187.5:8080/Tut4YouWebApp/webresources endpoint.
 
 _**API Calls**_
 
